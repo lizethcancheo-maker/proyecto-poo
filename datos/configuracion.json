@@ -1,0 +1,42 @@
+{
+  "medicos": [
+    "Dra. Ana Torres",
+    "Dr. Luis Herrera",
+    "Dra. Sofía Ramírez",
+    "Dr.Maximiliano"
+  ],
+  "horarios": [
+    "09:00 - 10:00",
+    "10:00 - 11:00",
+    "11:00 - 12:00",
+    "12:00 - 13:00",
+    "13:00 - 14:00",
+    "14:00 - 15:00",
+    "15:00 - 16:00",
+    "16:00 - 17:00",
+    "17:00 - 18:00"
+  ],
+  "tamanos": [
+    "Pequeño",
+    "Mediano",
+    "Grande",
+    "Extra grande"
+  ],
+  "convenios": [
+    {
+      "codigo": "SIN",
+      "nombre": "Sin descuento",
+      "porcentaje": 0
+    },
+    {
+      "codigo": "REFUGIO",
+      "nombre": "Convenio con refugio",
+      "porcentaje": 10
+    },
+    {
+      "codigo": "RESCATE",
+      "nombre": "Convenio con asociación de rescate",
+      "porcentaje": 15
+    }
+  ]
+}

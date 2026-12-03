@@ -1,0 +1,13 @@
+[
+  {
+    "id": "C-00001",
+    "fecha": "2026-12-03",
+    "tipo": "MEDICA",
+    "cliente": "Paola",
+    "mascota": "Lula",
+    "medico": "Dr.Maximiliano",
+    "tamanoMascota": "",
+    "horario": "10:00 - 11:00",
+    "folioVenta": "V-00003"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "folio": "V-00001",
+    "fechaHora": "2026-12-03T00:23:29.2983056",
+    "atendio": "Administrador",
+    "lineas": [
+      {
+        "codigo": "PROD-006",
+        "nombre": "Shampoo dermatológico",
+        "categoria": "Producto",
+        "precioUnitario": 90.00,
+        "cantidad": 1
+      }
+    ],
+    "convenio": "Sin descuento",
+    "porcentajeDescuento": 0,
+    "subtotal": 90.00,
+    "descuento": 0.00,
+    "total": 90.00,
+    "metodoPago": "Efectivo",
+    "montoRecibido": 1350.00,
+    "cambio": 1260.00,
+    "referencia": ""
+  },
+  {
+    "folio": "V-00002",
+    "fechaHora": "2026-12-03T14:06:03.148467",
+    "atendio": "Administrador",
+    "lineas": [
+      {
+        "codigo": "PROD-005",
+        "nombre": "Transportadora portátil",
+        "categoria": "Producto",
+        "precioUnitario": 280.00,
+        "cantidad": 1
+      }
+    ],
+    "convenio": "Convenio con refugio",
+    "porcentajeDescuento": 10,
+    "subtotal": 280.00,
+    "descuento": 28.00,
+    "total": 252.00,
+    "metodoPago": "Efectivo",
+    "montoRecibido": 500.00,
+    "cambio": 248.00,
+    "referencia": ""
+  },
+  {
+    "folio": "V-00003",
+    "fechaHora": "2026-12-03T15:36:22.4871444",
+    "atendio": "Administrador",
+    "lineas": [
+      {
+        "codigo": "MED-001",
+        "nombre": "Consulta General",
+        "categoria": "Servicio médico",
+        "precioUnitario": 500.00,
+        "cantidad": 1
+      }
+    ],
+    "convenio": "Sin descuento",
+    "porcentajeDescuento": 0,
+    "subtotal": 500.00,
+    "descuento": 0.00,
+    "total": 500.00,
+    "metodoPago": "Efectivo",
+    "montoRecibido": 500.00,
+    "cambio": 0.00,
+    "referencia": ""
+  }
+]

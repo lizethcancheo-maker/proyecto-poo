@@ -1,0 +1,130 @@
+[
+  {
+    "codigo": "PROD-001",
+    "tipo": "PRODUCTO",
+    "nombre": "Alimento premium (Adulto) 25kg",
+    "precio": 899.00,
+    "unidad": "pieza",
+    "imagen": "t1.png"
+  },
+  {
+    "codigo": "PROD-002",
+    "tipo": "PRODUCTO",
+    "nombre": "Alimento a granel (kg)",
+    "precio": 60.00,
+    "unidad": "kg",
+    "imagen": "t2.png"
+  },
+  {
+    "codigo": "PROD-003",
+    "tipo": "PRODUCTO",
+    "nombre": "Collar ajustable",
+    "precio": 75.00,
+    "unidad": "pieza",
+    "imagen": "t3.png"
+  },
+  {
+    "codigo": "PROD-004",
+    "tipo": "PRODUCTO",
+    "nombre": "Juguete de hueso",
+    "precio": 50.00,
+    "unidad": "pieza",
+    "imagen": "t4.png"
+  },
+  {
+    "codigo": "PROD-005",
+    "tipo": "PRODUCTO",
+    "nombre": "Transportadora portátil",
+    "precio": 280.00,
+    "unidad": "pieza",
+    "imagen": "t5.png"
+  },
+  {
+    "codigo": "PROD-006",
+    "tipo": "PRODUCTO",
+    "nombre": "Shampoo dermatológico",
+    "precio": 90.00,
+    "unidad": "pieza",
+    "imagen": "t6.png"
+  },
+  {
+    "codigo": "PROD-008",
+    "tipo": "PRODUCTO",
+    "nombre": "Rueda de ejercicio para roedor",
+    "precio": 180.00,
+    "unidad": "pieza",
+    "imagen": "t8.png"
+  },
+  {
+    "codigo": "MED-001",
+    "tipo": "SERVICIO_MEDICO",
+    "nombre": "Consulta General",
+    "precio": 500.00,
+    "imagen": "t2.1.png"
+  },
+  {
+    "codigo": "MED-002",
+    "tipo": "SERVICIO_MEDICO",
+    "nombre": "Aplicación de Vacuna",
+    "precio": 250.00,
+    "imagen": "t2.2.png"
+  },
+  {
+    "codigo": "MED-003",
+    "tipo": "SERVICIO_MEDICO",
+    "nombre": "Desparacitación",
+    "precio": 180.00,
+    "imagen": "t2.3.png"
+  },
+  {
+    "codigo": "MED-004",
+    "tipo": "SERVICIO_MEDICO",
+    "nombre": "Limpieza dental (Profilaxis)",
+    "precio": 500.00,
+    "imagen": "t2.4.jpeg"
+  },
+  {
+    "codigo": "EST-001",
+    "tipo": "SERVICIO_ESTETICO",
+    "nombre": "Baño y corte",
+    "precio": 300.00,
+    "imagen": "t3.1.png"
+  },
+  {
+    "codigo": "EST-002",
+    "tipo": "SERVICIO_ESTETICO",
+    "nombre": "Baño",
+    "precio": 150.00,
+    "imagen": "t3.2.png"
+  },
+  {
+    "codigo": "EST-003",
+    "tipo": "SERVICIO_ESTETICO",
+    "nombre": "Corte",
+    "precio": 180.00,
+    "imagen": "t3.3.png"
+  },
+  {
+    "codigo": "EST-004",
+    "tipo": "SERVICIO_ESTETICO",
+    "nombre": "Corte de uñas",
+    "precio": 120.00,
+    "imagen": "t3.4.png"
+  },
+  {
+    "codigo": "PROD-009",
+    "tipo": "PRODUCTO",
+    "nombre": "Arena para gato",
+    "precio": 160.00,
+    "unidad": "pieza",
+    "imagen": "prod-009.png"
+  },
+  {
+    "codigo": "PROD-010",
+    "tipo": "PRODUCTO",
+    "nombre": "Antiflamatorio",
+    "precio": 250.00,
+    "unidad": "pieza",
+    "imagen": "prod-010.png"
+  }
+]
