@@ -1,12 +1,12 @@
 package com.clinica.excepcion;
 
-/**
- * Error de regla de negocio (venta vacía, sin stock, monto insuficiente, etc.).
- * <p>
- * Es una excepción "sin revisar" (RuntimeException) para no llenar el código de
- * {@code throws}. Lleva un título corto y un mensaje para que el CONTROLADOR
- * pueda mostrarlos tal cual en una alerta; así el modelo y los servicios nunca
- * dependen de JavaFX.
+/*
+ * Sirve para avisar cuando pasa algo que no se permite en la venta o en el
+ * sistema (por ejemplo: carrito vacío, sin stock, falta dinero o falta llenar
+ * un dato de la cita).
+ *
+ * El modelo y los servicios lanzan este aviso sin usar ventanas de JavaFX,
+ * y el controlador se encarga de mostrarlo en pantalla.
  */
 public class NegocioException extends RuntimeException {
 

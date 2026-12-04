@@ -6,7 +6,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Historial de ventas terminadas: {@code ventas.json}. */
+/** Historial de ventas terminadas: ventas.json */
 public class VentaRepositorio extends RepositorioJson<List<Venta>> {
 
     public VentaRepositorio(Path carpeta) {

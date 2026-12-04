@@ -2,11 +2,7 @@ package com.clinica.modelo;
 
 import java.math.BigDecimal;
 
-/**
- * Renglón de una venta: una "foto" del elemento vendido (nombre y precio al
- * momento de la venta) con su cantidad. Se guarda así en {@code ventas.json}
- * para que un cambio futuro de precios no altere ventas pasadas.
- */
+
 public class LineaVenta {
 
     private String codigo;

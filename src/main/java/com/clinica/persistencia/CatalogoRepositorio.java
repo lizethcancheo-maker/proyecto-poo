@@ -11,12 +11,6 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Lee {@code catalogo.json} y convierte cada registro en el objeto correcto
- * (Producto, ServicioMedico o ServicioEstetico). El método {@link #crearItem}
- * funciona como una pequeña "fábrica": el JSON dice el tipo y aquí se decide
- * qué subclase construir.
- */
 public class CatalogoRepositorio extends RepositorioJson<List<ItemDto>> {
 
     public CatalogoRepositorio(Path carpeta) {

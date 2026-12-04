@@ -5,20 +5,7 @@ import java.math.BigDecimal;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/**
- * Clase base ABSTRACTA de las formas de pago. Segunda jerarquía del proyecto:
- * <pre>
- * MetodoPago
- *   ├── PagoEfectivo
- *   ├── PagoTarjeta
- *   └── PagoTransferencia
- * </pre>
- * Usa el patrón "método plantilla" (Template Method): {@link #procesar(BigDecimal)}
- * es final y siempre sigue los mismos pasos (validar → registrar → confirmar),
- * pero cada subclase decide cómo validar y qué datos guarda. Quien lo usa
- * (VentaServicio, controlador) solo conoce {@code MetodoPago}; no importa si
- * por dentro es efectivo, tarjeta o transferencia: ese es el polimorfismo.
- */
+
 public abstract class MetodoPago {
 
     private boolean confirmado;

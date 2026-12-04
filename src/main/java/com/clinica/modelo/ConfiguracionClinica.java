@@ -6,7 +6,7 @@ import java.util.List;
 /**
  * Datos configurables de la clínica que alimentan las listas desplegables
  * (médicos, horarios, tamaños) y los convenios de descuento.
- * Se guarda en {@code configuracion.json}.
+ * Se guarda en configuracion.json.
  */
 public class ConfiguracionClinica {
 

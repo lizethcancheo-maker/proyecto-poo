@@ -5,11 +5,6 @@ import com.clinica.persistencia.InventarioRepositorio;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * Existencias reales de los productos (las que están guardadas en
- * {@code inventario.json}). El carrito NO las modifica; solo se descuentan
- * cuando la venta se finaliza.
- */
 public class InventarioServicio {
 
     private final InventarioRepositorio repositorio;

@@ -40,19 +40,11 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.TilePane;
 import javafx.scene.layout.VBox;
 
-/**
- * CONTROLADOR de la pantalla Principal.fxml (punto de venta).
- * <p>
- * Es el "intermediario" del patrón MVC:
- * <ul>
- *   <li>Recibe los eventos de la VISTA (clics en "+", "-", métodos de pago, etc.).</li>
- *   <li>Traduce lo que escribió el usuario a datos y se los pasa al MODELO a
- *       través de {@link VentaServicio}.</li>
- *   <li>Cuando el servicio responde (o lanza {@link NegocioException}) actualiza
- *       las etiquetas y listas de la vista.</li>
- * </ul>
- * Aquí NO hay precios, inventario, descuentos ni escritura de archivos: todo
- * eso lo resuelven los servicios y el catálogo JSON.
+/*
+ * Controlador de la pantalla principal (Principal.fxml): actúa como intermediario.
+ * Recibe los eventos de la vista (clics, búsquedas, formularios y pagos), se los
+ * pasa a los servicios y actualiza la pantalla con el resultado.
+ * Aquí no se calculan totales, descuentos ni stock, ni se escriben archivos JSON.
  */
 public class PrincipalControl {
 
@@ -207,9 +199,7 @@ public class PrincipalControl {
         }
     }
 
-    // =====================================================================
     // Botones "+" de cada tarjeta: solo indican QUÉ código se quiere agregar
-    // =====================================================================
 
     @FXML private void agregarAlimentoPremium() { agregar("PROD-001"); }
     @FXML private void agregarAlimentoGranel() { agregar("PROD-002"); }
@@ -244,9 +234,8 @@ public class PrincipalControl {
         refrescarVenta();
     }
 
-    // =====================================================================
-    // Métodos de pago: la vista pide los datos, el modelo los valida
-    // =====================================================================
+   // Métodos de pago: la vista pide los datos, el modelo los valida
+
 
     @FXML
     private void seleccionarEfectivo() {
@@ -289,7 +278,6 @@ public class PrincipalControl {
                 .ifPresent(folio -> registrarPago(new PagoTransferencia(folio)));
     }
 
-    /** Recibe cualquier {@link MetodoPago}; no le importa cuál sea (polimorfismo). */
     private void registrarPago(MetodoPago pago) {
         try {
             venta.seleccionarPago(pago);
@@ -308,9 +296,7 @@ public class PrincipalControl {
         return true;
     }
 
-    // =====================================================================
     // Generar ticket = finalizar la venta
-    // =====================================================================
 
     @FXML
     private void generarTicket() {
@@ -353,9 +339,7 @@ public class PrincipalControl {
         cmbHorarioEstetica.setValue(null);
     }
 
-    // =====================================================================
     // Sección "Administrar": alta de productos/servicios y reposición de stock
-    // =====================================================================
 
     /** Llena las listas de la sección y oculta la pestaña a quien no sea administrador. */
     private void prepararAdministracion() {
@@ -520,9 +504,7 @@ public class PrincipalControl {
         lblArchivoImagen.setText("Sin imagen");
     }
 
-    // =====================================================================
     // Actualizar la vista con lo que dice el modelo
-    // =====================================================================
 
     /** Vuelve a dibujar resumen, totales y stock a partir del estado actual de la venta. */
     private void refrescarVenta() {

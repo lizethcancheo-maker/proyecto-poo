@@ -4,11 +4,6 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Venta ya terminada. Es el registro que se guarda en {@code ventas.json}.
- * Solo contiene datos (y getters); no calcula nada porque los cálculos ya se
- * hicieron en {@code VentaServicio} antes de crearla.
- */
 public class Venta {
 
     private String folio;

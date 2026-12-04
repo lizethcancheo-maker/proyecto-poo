@@ -6,7 +6,6 @@ import com.clinica.modelo.Venta;
 import java.math.BigDecimal;
 import java.util.Map;
 
-/** Convierte una {@link Venta} (datos) en el texto del comprobante (presentación). */
 public final class TicketVista {
 
     private TicketVista() {

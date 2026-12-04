@@ -4,7 +4,7 @@ import com.clinica.excepcion.NegocioException;
 
 /**
  * Cita que se captura en los formularios de "Servicios Médicos" o "Estética".
- * Se guarda en {@code citas.json} cuando la venta se finaliza.
+ * Se guarda en citas.json cuando la venta se finaliza.
  */
 public class Cita {
 

@@ -12,15 +12,6 @@ import com.clinica.persistencia.UsuarioRepositorio;
 import com.clinica.persistencia.VentaRepositorio;
 import java.nio.file.Path;
 
-/**
- * "Punto de armado" de la aplicación: crea los repositorios, los servicios y
- * los conecta entre sí (inyección de dependencias hecha a mano). Los
- * controladores piden aquí lo que necesitan en lugar de crear objetos por su
- * cuenta, así quedan desacoplados de la persistencia.
- * <p>
- * La carpeta de datos es {@code datos/} junto al proyecto; se puede cambiar
- * con {@code -Dclinica.datos=ruta}.
- */
 public class ContextoAplicacion {
 
     private static ContextoAplicacion instancia;

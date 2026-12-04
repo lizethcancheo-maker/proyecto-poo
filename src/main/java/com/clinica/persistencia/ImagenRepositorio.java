@@ -9,12 +9,6 @@ import java.nio.file.StandardCopyOption;
 import java.util.Locale;
 import java.util.Set;
 
-/**
- * Guarda las imágenes de los productos nuevos dentro de la carpeta de imágenes
- * del proyecto ({@code src/main/resources/com/clinica/imagenes}). La imagen se
- * copia con el código del producto como nombre (ej. {@code prod-009.png}), así
- * no se sobrescriben las imágenes que ya existen.
- */
 public class ImagenRepositorio {
 
     private static final Set<String> EXTENSIONES = Set.of("png", "jpg", "jpeg", "gif");

@@ -3,22 +3,7 @@ package com.clinica.modelo;
 import java.math.BigDecimal;
 import java.util.Optional;
 
-/**
- * Clase base ABSTRACTA de todo lo que se puede agregar a una venta.
- * <p>
- * Aquí está la HERENCIA principal del proyecto:
- * <pre>
- * ItemVendible
- *   ├── Producto
- *   └── Servicio (abstracta)
- *         ├── ServicioMedico
- *         └── ServicioEstetico
- * </pre>
- * Contiene lo que todos tienen en común (código, nombre, precio, imagen) y
- * declara métodos abstractos o sobrescribibles que cada subclase responde a su
- * manera. Gracias al POLIMORFISMO, el resto del sistema trabaja con
- * {@code ItemVendible} sin preguntar "¿qué tipo eres?" con {@code instanceof}.
- */
+
 public abstract class ItemVendible {
 
     private final String codigo;

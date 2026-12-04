@@ -10,11 +10,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-/**
- * Consulta de productos y servicios, y alta de elementos nuevos.
- * El catálogo se carga una vez y se mantiene en memoria; cada alta también
- * se escribe en {@code catalogo.json}.
- */
 public class CatalogoServicio {
 
     private final CatalogoRepositorio repositorio;

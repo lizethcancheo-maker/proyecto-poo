@@ -6,7 +6,7 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Agenda de citas médicas y de estética: {@code citas.json}. */
+/** Agenda de citas médicas y de estética: citas.json*/
 public class CitaRepositorio extends RepositorioJson<List<Cita>> {
 
     public CitaRepositorio(Path carpeta) {

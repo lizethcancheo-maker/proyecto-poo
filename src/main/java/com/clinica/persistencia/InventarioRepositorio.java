@@ -4,7 +4,7 @@ import com.google.gson.reflect.TypeToken;
 import java.nio.file.Path;
 import java.util.Map;
 
-/** Existencias de cada producto: {@code inventario.json} con la forma {"PROD-001": 12, ...}. */
+/** Existencias de cada producto: inventario.json con la forma {"PROD-001": 12, ...}. */
 public class InventarioRepositorio extends RepositorioJson<Map<String, Integer>> {
 
     public InventarioRepositorio(Path carpeta) {

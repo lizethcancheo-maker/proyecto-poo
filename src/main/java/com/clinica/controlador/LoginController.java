@@ -14,12 +14,10 @@ import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
-/**
- * CONTROLADOR de la pantalla Login.fxml (VISTA).
- * <p>
- * Su trabajo: recibir los clics y textos de la vista, pedirle al servicio
- * de autenticación (MODELO) que valide, y navegar a la pantalla principal.
- * No contiene usuarios ni contraseñas: eso está en {@code usuarios.json}.
+/*
+ * Recibe los clics y textos de la vista, pide al servicio de autenticación
+ * que valide las credenciales y, si todo está bien, abre la pantalla principal.
+ * No guarda usuarios ni contraseñas aquí: esos datos viven en usuarios.json.
  */
 public class LoginController {
 
@@ -62,7 +60,7 @@ public class LoginController {
         double y = ventana.getY();
 
         ventana.setScene(new Scene(root, ancho, alto));
-        ventana.setTitle("VETCARE - Punto de Venta");
+        ventana.setTitle("PetVet- Punto de Venta");
         ventana.setX(x);
         ventana.setY(y);
     }

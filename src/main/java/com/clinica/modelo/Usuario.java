@@ -1,9 +1,5 @@
 package com.clinica.modelo;
 
-/**
- * Persona que puede entrar al sistema. La contraseña NUNCA se guarda en texto
- * plano: solo su hash (SHA-256 con "sal"), calculado en {@code AutenticacionServicio}.
- */
 public class Usuario {
 
     private String usuario;

@@ -13,21 +13,6 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 
-/**
- * Clase base de todos los repositorios. Sabe leer y escribir UN archivo JSON
- * completo; las subclases solo indican qué archivo es, qué tipo de dato guarda
- * y cuál es su contenido inicial.
- * <p>
- * Buenas prácticas aplicadas:
- * <ul>
- *   <li>UTF-8 siempre, para que acentos y "ñ" no se dañen.</li>
- *   <li>Si el archivo no existe se crea con los datos iniciales.</li>
- *   <li>Escritura segura: primero se escribe un archivo temporal y luego se
- *       reemplaza el original, así un corte de luz no deja el JSON a medias.</li>
- * </ul>
- *
- * @param <T> tipo de dato que guarda el archivo (lista, mapa u objeto)
- */
 public abstract class RepositorioJson<T> {
 
     private static final Gson GSON = new GsonBuilder()

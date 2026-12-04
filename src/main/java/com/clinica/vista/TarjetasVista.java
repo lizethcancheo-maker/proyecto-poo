@@ -16,14 +16,6 @@ import javafx.scene.image.ImageView;
 import javafx.scene.layout.Pane;
 import javafx.scene.layout.VBox;
 
-/**
- * Apoyo para las "tarjetas" (cada VBox con imagen, nombre, precio y botón "+")
- * que ya están dibujadas en Principal.fxml. Así no hay que cambiar el diseño:
- * en lugar de eso, al arrancar se actualiza el precio mostrado con el del
- * catálogo JSON y se habilita el buscador.
- * <p>
- * Estructura esperada de cada tarjeta: [imagen, nombre, precio, (stock), botón +].
- */
 public final class TarjetasVista {
 
     private TarjetasVista() {

@@ -10,11 +10,6 @@ import java.math.BigDecimal;
 import java.nio.file.Path;
 import java.util.List;
 
-/**
- * Reglas de la sección "Administrar": dar de alta productos o servicios
- * nuevos (con su imagen y stock inicial) y reponer existencias.
- * Valida todo ANTES de escribir algo, para no dejar los JSON a medias.
- */
 public class AdministracionServicio {
 
     /** Unidades de venta permitidas para un producto. */

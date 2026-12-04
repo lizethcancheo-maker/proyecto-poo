@@ -5,11 +5,6 @@ import com.clinica.modelo.Usuario;
 import com.clinica.persistencia.UsuarioRepositorio;
 import com.clinica.util.Seguridad;
 
-/**
- * Regla de negocio del inicio de sesión. Compara el usuario y el hash de la
- * contraseña contra {@code usuarios.json}; el controlador solo le entrega lo
- * que el usuario escribió.
- */
 public class AutenticacionServicio {
 
     private final UsuarioRepositorio repositorio;

@@ -2,11 +2,6 @@ package com.clinica.modelo;
 
 import java.math.BigDecimal;
 
-/**
- * Clase abstracta intermedia para todos los servicios. Un servicio nunca tiene
- * existencias, por eso {@link #controlaInventario()} se resuelve aquí una sola
- * vez para todas las subclases.
- */
 public abstract class Servicio extends ItemVendible {
 
     protected Servicio(String codigo, String nombre, BigDecimal precio, String imagen) {

@@ -5,7 +5,7 @@ import com.google.gson.reflect.TypeToken;
 import java.nio.file.Path;
 import java.util.List;
 
-/** Usuarios del sistema: {@code usuarios.json}. */
+/** Usuarios del sistema: usuarios.json*/
 public class UsuarioRepositorio extends RepositorioJson<List<Usuario>> {
 
     public UsuarioRepositorio(Path carpeta) {

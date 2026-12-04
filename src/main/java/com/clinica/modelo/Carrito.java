@@ -11,10 +11,12 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-/**
- * Lista de elementos de la venta en curso. Mantiene el orden en que se
- * agregaron (LinkedHashMap) y solo guarda datos y operaciones simples;
- * las reglas de stock y descuentos viven en {@code VentaServicio}.
+/*
+ * Guarda los productos y servicios que se van agregando a la venta actual.
+ * Conserva el orden en que se añadieron y hace operaciones sencillas (sumar,
+ * restar, calcular subtotal y revisar qué citas se piden).
+ *
+ * Las reglas de inventario y descuentos no van aquí: se manejan en VentaServicio.
  */
 public class Carrito {
 

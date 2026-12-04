@@ -7,11 +7,6 @@ import java.security.NoSuchAlgorithmException;
 import java.security.SecureRandom;
 import java.util.HexFormat;
 
-/**
- * Utilidades de seguridad para contraseñas. Está aparte para que tanto la
- * persistencia (al crear el usuario inicial) como el servicio de autenticación
- * (al comparar) usen exactamente el mismo cálculo, sin depender uno del otro.
- */
 public final class Seguridad {
 
     private Seguridad() {

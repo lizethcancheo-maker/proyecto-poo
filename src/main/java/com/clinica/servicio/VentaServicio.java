@@ -19,14 +19,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/**
- * Corazón de la lógica del punto de venta. Mantiene la venta EN CURSO
- * (carrito, convenio y método de pago) y aplica todas las reglas:
- * stock, descuentos, totales, validación de pago y citas, y el guardado final.
- * <p>
- * El controlador solo llama a estos métodos y pinta el resultado; no hace
- * cuentas ni decide reglas.
- */
+
 public class VentaServicio {
 
     private final CatalogoServicio catalogo;

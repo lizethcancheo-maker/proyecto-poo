@@ -6,11 +6,7 @@ import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.layout.HBox;
 
-/**
- * Construye la fila visual de un elemento del resumen de venta
- * (nombre, cantidad con botón "-" y precio). Usa los mismos estilos y medidas
- * que tenía la pantalla original.
- */
+
 public final class FilaVentaVista {
 
     private FilaVentaVista() {
